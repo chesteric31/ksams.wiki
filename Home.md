@@ -1,7 +1,7 @@
 KSAMS Entity Relationship Diagram
 ---------------------------------
 
-| Armors  |
-| ------- |
-| Id      |
-| Name    |
+|Armor  |
+|-------|
+|Id     |
+|Name   |
