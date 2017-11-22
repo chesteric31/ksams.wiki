@@ -5,4 +5,4 @@ KSAMS Entity Relationship Diagram
 |-------|  |--------------|  |Strength|
 |ID     |<-|FK_ARMOR      |  |--------|
 |NAME   |  |FK_STRENGTH   |->|ID      |
-           |VALUE            |NAME    | 
+           |VALUE         |  |NAME    | 
